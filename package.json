@@ -1,0 +1,18 @@
+{
+  "name": "backend",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.2",
+    "@yash4903/medium-common": "^1.0.3",
+    "hono": "^4.12.5",
+    "prisma": "^6.19.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.4.0"
+  }
+}
